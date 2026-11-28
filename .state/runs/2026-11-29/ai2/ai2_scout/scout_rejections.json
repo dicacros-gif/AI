@@ -1,0 +1,13 @@
+{
+  "phase": "ai2_scout",
+  "kind": "scout",
+  "domain": "ai2",
+  "page": "ai2",
+  "generatedAt": "2026-11-28T22:06:20.220630Z",
+  "runDateKst": "2026-11-29",
+  "scheduledStartKst": "00:05 KST",
+  "phaseSlotKst": "02:22 KST",
+  "stateBranch": "ai-watch-state",
+  "rejections": [],
+  "defaultBias": "prefer software/service/engine/enabling-tech over hardware-first vendors"
+}
