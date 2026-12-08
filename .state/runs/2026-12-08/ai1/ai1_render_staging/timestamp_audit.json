@@ -3,7 +3,7 @@
   "kind": "render",
   "domain": "ai1",
   "page": "ai1",
-  "generatedAt": "2026-12-08T04:14:56.992105Z",
+  "generatedAt": "2026-12-08T07:33:54.952903Z",
   "runDateKst": "2026-12-08",
   "scheduledStartKst": "00:05 KST",
   "phaseSlotKst": "01:40 KST",
@@ -12,8 +12,8 @@
     "ai1": {
       "page": "/home/runner/work/AI/AI/1/index.html",
       "visibleLabels": [
-        "'26.12.8 (화) 13:14 KST 기준",
-        "'26.12.8 (화) 13:14 KST 기준"
+        "'26.12.8 (화) 16:33 KST 기준",
+        "'26.12.8 (화) 16:33 KST 기준"
       ],
       "pass": true,
       "issues": []
@@ -21,8 +21,8 @@
     "ai2": {
       "page": "/home/runner/work/AI/AI/2/index.html",
       "visibleLabels": [
-        "'26.12.8 (화) 13:14 KST 기준",
-        "'26.12.8 (화) 13:14 KST 기준"
+        "'26.12.8 (화) 16:33 KST 기준",
+        "'26.12.8 (화) 16:33 KST 기준"
       ],
       "pass": true,
       "issues": []
