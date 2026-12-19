@@ -3,7 +3,7 @@
   "kind": "render",
   "domain": "ai2",
   "page": "ai2",
-  "generatedAt": "2026-12-18T19:41:05.099239Z",
+  "generatedAt": "2026-12-19T01:12:18.283699Z",
   "runDateKst": "2026-12-19",
   "scheduledStartKst": "00:05 KST",
   "phaseSlotKst": "03:22 KST",
@@ -621,6 +621,6 @@
   "normalized": {
     "ai1": "/home/runner/work/AI/AI/1/index.html",
     "ai2": "/home/runner/work/AI/AI/2/index.html",
-    "visible_timestamp": "'26.12.19 (토) 04:41 KST 기준"
+    "visible_timestamp": "'26.12.19 (토) 10:12 KST 기준"
   }
 }
