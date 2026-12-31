@@ -1,0 +1,13 @@
+{
+  "phase": "ai1_entity_resolution",
+  "kind": "entity_resolution",
+  "domain": "ai1",
+  "page": "ai1",
+  "generatedAt": "2026-12-31T21:19:07.443221Z",
+  "runDateKst": "2027-01-01",
+  "scheduledStartKst": "00:05 KST",
+  "phaseSlotKst": "00:50 KST",
+  "stateBranch": "ai-watch-state",
+  "resolved": [],
+  "duplicateIds": []
+}
