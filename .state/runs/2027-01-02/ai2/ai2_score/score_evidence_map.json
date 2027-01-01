@@ -1,0 +1,12 @@
+{
+  "phase": "ai2_score",
+  "kind": "score",
+  "domain": "ai2",
+  "page": "ai2",
+  "generatedAt": "2027-01-01T21:41:14.624695Z",
+  "runDateKst": "2027-01-02",
+  "scheduledStartKst": "00:05 KST",
+  "phaseSlotKst": "03:12 KST",
+  "stateBranch": "ai-watch-state",
+  "evidence": {}
+}
